@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Node / React
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+.pnp.*
+.next/
+out/
+.nuxt/
+.cache/
+parcel-cache/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+*.secret
+
+# Data and generated assets
+data/finance.db
+data/chunks.json
+data/vector_store/
+data/cache/
+data/pdfs/*.pdf
+finance.db
+
+# Evaluation and test artifacts
+eval_results.csv
+.pytest_cache/
+coverage/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
