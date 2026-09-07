@@ -8,7 +8,7 @@ A Hybrid RAG (Retrieval-Augmented Generation) evaluation kit that routes queries
 - **Unstructured data**: PDF reports; chunked, embedded, and searched.
 - **Local LLMs**: Ollama-based; semantic caching to reduce redundant calls.
 - **Evaluation**: Golden dataset, LLM-as-a-Judge metrics, and assessment tests.
-
+  
 ## Prerequisites
 
 - Python 3.11+
